@@ -8,14 +8,14 @@ module top_module (
     assign out=in;
 endmodule
 
-//GND
+### GND
 module top_module (
     output out
 );
     assign out=1'b0;
 endmodule
 
-//NOR
+### NOR
 module top_module (
     input in1,
     input in2,
